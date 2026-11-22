@@ -28,30 +28,30 @@
 </line>
 
 
-    <circle cx="171" cy="236" r="3" fill="#ffaa00">
-      <animate attributeName="r" values="3;8;3" dur="0.9822041976907917s" repeatCount="indefinite"/>
+    <circle cx="395" cy="143" r="3" fill="#ffaa00">
+      <animate attributeName="r" values="3;8;3" dur="1.4563174516956505s" repeatCount="indefinite"/>
     </circle>
     
-    <circle cx="215" cy="192" r="3" fill="#ffaa00">
-      <animate attributeName="r" values="3;8;3" dur="0.9038117694090245s" repeatCount="indefinite"/>
+    <circle cx="155" cy="313" r="3" fill="#ffaa00">
+      <animate attributeName="r" values="3;8;3" dur="1.099804539102016s" repeatCount="indefinite"/>
     </circle>
     
-    <circle cx="322" cy="152" r="3" fill="#ffaa00">
-      <animate attributeName="r" values="3;8;3" dur="1.0853092827420008s" repeatCount="indefinite"/>
+    <circle cx="353" cy="330" r="3" fill="#ffaa00">
+      <animate attributeName="r" values="3;8;3" dur="0.9349834649934666s" repeatCount="indefinite"/>
     </circle>
     
-    <circle cx="426" cy="407" r="3" fill="#ffaa00">
-      <animate attributeName="r" values="3;8;3" dur="1.4922586399134712s" repeatCount="indefinite"/>
+    <circle cx="207" cy="263" r="3" fill="#ffaa00">
+      <animate attributeName="r" values="3;8;3" dur="1.3000043500439926s" repeatCount="indefinite"/>
     </circle>
     
 
-<rect x="20" y="420" width="213" height="8" fill="#ffaa00" class="glow"/>
-<rect x="20" y="440" width="279" height="8" fill="#ffaa00"/>
+<rect x="20" y="420" width="75" height="8" fill="#ffaa00" class="glow"/>
+<rect x="20" y="440" width="102" height="8" fill="#ffaa00"/>
 
-<text x="20" y="30" class="text">LATENCY: 61 ms</text>
-<text x="20" y="50" class="text">CPU: 71%</text>
-<text x="20" y="70" class="text">MEM: 93%</text>
-<text x="20" y="90" class="text">SEC: HIGH</text>
+<text x="20" y="30" class="text">LATENCY: 55 ms</text>
+<text x="20" y="50" class="text">CPU: 25%</text>
+<text x="20" y="70" class="text">MEM: 34%</text>
+<text x="20" y="90" class="text">SEC: MEDIUM</text>
 <text x="20" y="110" class="text">THREAT: ELEVATED</text>
 
 <text x="250" y="255" text-anchor="middle" class="text glow">
@@ -59,7 +59,7 @@
 </text>
 
 <text x="250" y="280" text-anchor="middle" class="text">
-  LEARNING...
+  ANALYZING...
 </text>
 
 </svg>
