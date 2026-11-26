@@ -28,29 +28,29 @@
 </line>
 
 
-    <circle cx="435" cy="383" r="3" fill="#ff0033">
-      <animate attributeName="r" values="3;8;3" dur="1.3022899690374337s" repeatCount="indefinite"/>
+    <circle cx="119" cy="251" r="3" fill="#ff0033">
+      <animate attributeName="r" values="3;8;3" dur="0.9936383510070153s" repeatCount="indefinite"/>
     </circle>
     
-    <circle cx="418" cy="261" r="3" fill="#ff0033">
-      <animate attributeName="r" values="3;8;3" dur="1.2952044046943225s" repeatCount="indefinite"/>
+    <circle cx="186" cy="276" r="3" fill="#ff0033">
+      <animate attributeName="r" values="3;8;3" dur="0.9462939079176329s" repeatCount="indefinite"/>
     </circle>
     
-    <circle cx="125" cy="306" r="3" fill="#ff0033">
-      <animate attributeName="r" values="3;8;3" dur="0.9296150013087905s" repeatCount="indefinite"/>
+    <circle cx="303" cy="327" r="3" fill="#ff0033">
+      <animate attributeName="r" values="3;8;3" dur="1.1234852934856396s" repeatCount="indefinite"/>
     </circle>
     
-    <circle cx="107" cy="254" r="3" fill="#ff0033">
-      <animate attributeName="r" values="3;8;3" dur="1.2213247420212214s" repeatCount="indefinite"/>
+    <circle cx="154" cy="384" r="3" fill="#ff0033">
+      <animate attributeName="r" values="3;8;3" dur="1.2248696930866145s" repeatCount="indefinite"/>
     </circle>
     
 
-<rect x="20" y="420" width="174" height="8" fill="#ff0033" class="glow"/>
-<rect x="20" y="440" width="201" height="8" fill="#ff0033"/>
+<rect x="20" y="420" width="219" height="8" fill="#ff0033" class="glow"/>
+<rect x="20" y="440" width="168" height="8" fill="#ff0033"/>
 
-<text x="20" y="30" class="text">LATENCY: 83 ms</text>
-<text x="20" y="50" class="text">CPU: 58%</text>
-<text x="20" y="70" class="text">MEM: 67%</text>
+<text x="20" y="30" class="text">LATENCY: 62 ms</text>
+<text x="20" y="50" class="text">CPU: 73%</text>
+<text x="20" y="70" class="text">MEM: 56%</text>
 <text x="20" y="90" class="text">SEC: MEDIUM</text>
 <text x="20" y="110" class="text">THREAT: CRITICAL</text>
 
@@ -59,7 +59,7 @@
 </text>
 
 <text x="250" y="280" text-anchor="middle" class="text">
-  ANALYZING...
+  SCANNING...
 </text>
 
 </svg>
