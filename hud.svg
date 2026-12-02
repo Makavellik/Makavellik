@@ -28,30 +28,30 @@
 </line>
 
 
-    <circle cx="64" cy="166" r="3" fill="#ff0033">
-      <animate attributeName="r" values="3;8;3" dur="1.139060960546213s" repeatCount="indefinite"/>
+    <circle cx="331" cy="189" r="3" fill="#ff0033">
+      <animate attributeName="r" values="3;8;3" dur="1.1422528832950007s" repeatCount="indefinite"/>
     </circle>
     
-    <circle cx="262" cy="215" r="3" fill="#ff0033">
-      <animate attributeName="r" values="3;8;3" dur="1.1460504768726059s" repeatCount="indefinite"/>
+    <circle cx="166" cy="277" r="3" fill="#ff0033">
+      <animate attributeName="r" values="3;8;3" dur="1.2492223054324685s" repeatCount="indefinite"/>
     </circle>
     
-    <circle cx="108" cy="375" r="3" fill="#ff0033">
-      <animate attributeName="r" values="3;8;3" dur="1.0985125552512436s" repeatCount="indefinite"/>
+    <circle cx="125" cy="354" r="3" fill="#ff0033">
+      <animate attributeName="r" values="3;8;3" dur="1.0295314793288284s" repeatCount="indefinite"/>
     </circle>
     
-    <circle cx="417" cy="231" r="3" fill="#ff0033">
-      <animate attributeName="r" values="3;8;3" dur="1.207962725038077s" repeatCount="indefinite"/>
+    <circle cx="211" cy="335" r="3" fill="#ff0033">
+      <animate attributeName="r" values="3;8;3" dur="1.0180964056992594s" repeatCount="indefinite"/>
     </circle>
     
 
-<rect x="20" y="420" width="156" height="8" fill="#ff0033" class="glow"/>
-<rect x="20" y="440" width="135" height="8" fill="#ff0033"/>
+<rect x="20" y="420" width="105" height="8" fill="#ff0033" class="glow"/>
+<rect x="20" y="440" width="162" height="8" fill="#ff0033"/>
 
-<text x="20" y="30" class="text">LATENCY: 37 ms</text>
-<text x="20" y="50" class="text">CPU: 52%</text>
-<text x="20" y="70" class="text">MEM: 45%</text>
-<text x="20" y="90" class="text">SEC: HIGH</text>
+<text x="20" y="30" class="text">LATENCY: 33 ms</text>
+<text x="20" y="50" class="text">CPU: 35%</text>
+<text x="20" y="70" class="text">MEM: 54%</text>
+<text x="20" y="90" class="text">SEC: LOW</text>
 <text x="20" y="110" class="text">THREAT: CRITICAL</text>
 
 <text x="250" y="255" text-anchor="middle" class="text glow">
