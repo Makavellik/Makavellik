@@ -52,12 +52,12 @@
 
 <!-- Estado IA -->
 <text x="50%" y="120" text-anchor="middle" class="subtitle">
-  ⚡ AI SYSTEM ACTIVE • ACTIVE
+  ⚡ AI SYSTEM ACTIVE • OPTIMIZING
 </text>
 
 <!-- Datos -->
 <text x="50%" y="145" text-anchor="middle" class="subtitle">
-  🧠 CPU: 79% • 💾 MEM: 25% • 📡 LAT: 20ms
+  🧠 CPU: 84% • 💾 MEM: 50% • 📡 LAT: 81ms
 </text>
 
 <!-- Redes -->
