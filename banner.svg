@@ -57,7 +57,7 @@
 
 <!-- Datos -->
 <text x="50%" y="145" text-anchor="middle" class="subtitle">
-  🧠 CPU: 81% • 💾 MEM: 62% • 📡 LAT: 63ms
+  🧠 CPU: 65% • 💾 MEM: 64% • 📡 LAT: 76ms
 </text>
 
 <!-- Redes -->
