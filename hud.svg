@@ -28,29 +28,29 @@
 </line>
 
 
-    <circle cx="135" cy="252" r="3" fill="#00ffff">
-      <animate attributeName="r" values="3;8;3" dur="1.3188101970930592s" repeatCount="indefinite"/>
+    <circle cx="323" cy="303" r="3" fill="#00ffff">
+      <animate attributeName="r" values="3;8;3" dur="1.0343859147297092s" repeatCount="indefinite"/>
     </circle>
     
-    <circle cx="317" cy="182" r="3" fill="#00ffff">
-      <animate attributeName="r" values="3;8;3" dur="1.23968480680837s" repeatCount="indefinite"/>
+    <circle cx="210" cy="257" r="3" fill="#00ffff">
+      <animate attributeName="r" values="3;8;3" dur="1.2920958754416674s" repeatCount="indefinite"/>
     </circle>
     
-    <circle cx="63" cy="176" r="3" fill="#00ffff">
-      <animate attributeName="r" values="3;8;3" dur="1.2676733924339758s" repeatCount="indefinite"/>
+    <circle cx="283" cy="65" r="3" fill="#00ffff">
+      <animate attributeName="r" values="3;8;3" dur="0.9143705454939107s" repeatCount="indefinite"/>
     </circle>
     
-    <circle cx="213" cy="67" r="3" fill="#00ffff">
-      <animate attributeName="r" values="3;8;3" dur="1.4706444581031128s" repeatCount="indefinite"/>
+    <circle cx="398" cy="152" r="3" fill="#00ffff">
+      <animate attributeName="r" values="3;8;3" dur="1.2453678629099167s" repeatCount="indefinite"/>
     </circle>
     
 
-<rect x="20" y="420" width="261" height="8" fill="#00ffff" class="glow"/>
-<rect x="20" y="440" width="198" height="8" fill="#00ffff"/>
+<rect x="20" y="420" width="45" height="8" fill="#00ffff" class="glow"/>
+<rect x="20" y="440" width="84" height="8" fill="#00ffff"/>
 
-<text x="20" y="30" class="text">LATENCY: 43 ms</text>
-<text x="20" y="50" class="text">CPU: 87%</text>
-<text x="20" y="70" class="text">MEM: 66%</text>
+<text x="20" y="30" class="text">LATENCY: 110 ms</text>
+<text x="20" y="50" class="text">CPU: 15%</text>
+<text x="20" y="70" class="text">MEM: 28%</text>
 <text x="20" y="90" class="text">SEC: MEDIUM</text>
 <text x="20" y="110" class="text">THREAT: STABLE</text>
 
@@ -59,7 +59,7 @@
 </text>
 
 <text x="250" y="280" text-anchor="middle" class="text">
-  LEARNING...
+  ADAPTING...
 </text>
 
 </svg>
